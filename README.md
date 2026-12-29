@@ -21,13 +21,20 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/activity?username=asamgx&theme=dark">
+    <img alt="A year of GitHub contributions" src="https://readme-cards-rust.vercel.app/activity?username=asamgx">
+  </picture>
+</p>
+
+<p align="center">
   <img src="./dancing-gopher.gif" alt="gopher dancing" />
 </p>
 
-<p align="center">🌱 I’m currently working on a REST API boilerplate using GoLang and Echo framework!</p>    
+<p align="center">🌱 My latest project:</p>
 <p align="center">
-  <a href="https://github.com/asamgx/echo-engine"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=echo-engine&theme=dark">
-    <img alt="echo-engine" src="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=echo-engine">
+  <a href="https://readme-cards-rust.vercel.app/latest?username=asamgx"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=latest&theme=dark">
+    <img alt="My latest project" src="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=latest">
   </picture></a>
 </p>
