@@ -15,8 +15,8 @@
     <img alt="GitHub stats" src="https://readme-cards-rust.vercel.app/stats?username=asamgx">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook,Roff,HTML,CSS,PHP,Hack&theme=dark">
-    <img alt="Top languages" src="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook,Roff,HTML,CSS,PHP,Hack">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook%2CRoff%2CHTML%2CCSS%2CPHP%2CHack&theme=dark">
+    <img alt="Top languages" src="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook%2CRoff%2CHTML%2CCSS%2CPHP%2CHack">
   </picture>
 </p>
 
