@@ -22,6 +22,8 @@
 
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/activity?username=asamgx&width=400&theme=dark">
+    <source media="(max-width: 600px)" srcset="https://readme-cards-rust.vercel.app/activity?username=asamgx&width=400">
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/activity?username=asamgx&theme=dark">
     <img alt="A year of GitHub contributions" src="https://readme-cards-rust.vercel.app/activity?username=asamgx">
   </picture>
