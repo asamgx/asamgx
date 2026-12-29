@@ -3,12 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-psi-ashen.vercel.app?user=asamgx&theme=monokai-metallian&hide_border=true&short_numbers=true" alt="GitHub Streak" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/streak?username=asamgx&theme=dark">
+    <img alt="GitHub streak" src="https://readme-cards-rust.vercel.app/streak?username=asamgx">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Github Stats" src="https://github-readme-stats-delta-murex-97.vercel.app/api/?username=asamgx&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Top Languages" src="https://github-readme-stats-delta-murex-97.vercel.app/api/top-langs/?username=asamgx&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff,HTML,CSS,PHP,Hack" height="192px"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/stats?username=asamgx&theme=dark">
+    <img alt="GitHub stats" src="https://readme-cards-rust.vercel.app/stats?username=asamgx">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook,Roff,HTML,CSS,PHP,Hack&theme=dark">
+    <img alt="Top languages" src="https://readme-cards-rust.vercel.app/top-langs?username=asamgx&hide=Jupyter%20Notebook,Roff,HTML,CSS,PHP,Hack">
+  </picture>
 </p>
 
 <p align="center">
@@ -17,5 +26,8 @@
 
 <p align="center">🌱 I’m currently working on a REST API boilerplate using GoLang and Echo framework!</p>    
 <p align="center">
-  <a href="https://github.com/asamgx/echo-engine"><img src="https://github-readme-stats-delta-murex-97.vercel.app/api/pin/?username=asamgx&repo=echo-engine" alt="Latest Project" /></a>
+  <a href="https://github.com/asamgx/echo-engine"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=echo-engine&theme=dark">
+    <img alt="echo-engine" src="https://readme-cards-rust.vercel.app/pin?username=asamgx&repo=echo-engine">
+  </picture></a>
 </p>
